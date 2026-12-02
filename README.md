@@ -3,8 +3,7 @@
 A community specification of the `.bww` file format used by **Bagpipe Music Writer** (BMW) and its successors for
 Great Highland Bagpipe music.
 
-BMW has never published a specification for its format, yet thousands of pipe tunes are shared as `.bww` files. This
-repository writes down what the format means, so that anyone building a reader, converter, engraver, player or
+This repository writes down what the `.bww` format means, so that anyone building a reader, converter, engraver, player or
 music-recognition tool can get the details right and agree with one another.
 
 ## What's here
