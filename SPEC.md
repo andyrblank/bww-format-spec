@@ -17,6 +17,8 @@ specification, so this document describes the format as it is actually written a
 The exact token tables are in [`bww-tokens.json`](bww-tokens.json). Where prose and JSON disagree, the JSON is the more
 precise statement; please report the difference.
 
+For multi-part arrangements combining multiple `.bww` files in a single container, see [`BWWM.md`](BWWM.md).
+
 **For implementers:** read `bww-tokens.json` for the token lists, then sections 3 (tokens), 4 (bar lengths) and 7
 (canonical form). A file is well formed when every token is recognised (section 3) and every bar has the right length
 (section 4).

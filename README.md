@@ -3,16 +3,16 @@
 A community specification of the `.bww` file format used by **Bagpipe Music Writer** (BMW) and its successors for
 Great Highland Bagpipe music.
 
-This repository writes down what the `.bww` format means, so that anyone building a reader, converter, engraver, player or
-music-recognition tool can get the details right and agree with one another.
+This repository writes down what the `.bww` format means, along with [`.bwwm`](BWWM.md) (a companion XML container format defined by this project for multi-part `.bww` arrangements), so that anyone building a reader, converter, engraver, player or music-recognition tool can get the details right and agree with one another.
 
 ## What's here
 
 | File | Contents |
 |---|---|
-| [`SPEC.md`](SPEC.md) | The specification: file layout, every token, bar-length rules, a canonical form for writers, real-world quirks, examples, and a mapping to MEI. |
+| [`SPEC.md`](SPEC.md) | The `.bww` specification: file layout, every token, bar-length rules, a canonical form for writers, real-world quirks, examples, and a mapping to MEI. |
+| [`BWWM.md`](BWWM.md) | The BWWM v1 specification: an open XML container format holding one or more `.bww` parts with stable IDs, display names, ordering, validation, and canonical form. |
 | [`bww-tokens.json`](bww-tokens.json) | Machine-readable token tables: pitches, regex patterns for the token families, the fixed tokens, and all 363 embellishment names with their gracenotes. |
-| [`examples/`](examples/) | Complete `.bww` files for the examples in the spec. |
+| [`examples/`](examples/) | Complete `.bww` and `.bwwm` files for the examples in the specs. |
 
 ## How it was made
 
@@ -60,8 +60,8 @@ Corrections are welcome, especially:
 - tokens found in real files that the spec doesn't cover;
 - differences between this spec and another implementation.
 
-Please include a short `.bww` snippet that shows the case. Keep `SPEC.md` and `bww-tokens.json` in step: a change to
-one should be reflected in the other.
+Please include a short `.bww` or `.bwwm` snippet that shows the case. Keep `SPEC.md`, `BWWM.md` and `bww-tokens.json` in step: a change to
+one should be reflected in the others.
 
 ## Trademarks
 
