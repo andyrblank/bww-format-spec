@@ -5,6 +5,12 @@ Great Highland Bagpipe music.
 
 This repository writes down what the `.bww` format means, along with [`.bwwm`](BWWM.md) (a companion XML container format defined by this project for multi-part `.bww` arrangements), so that anyone building a reader, converter, engraver, player or music-recognition tool can get the details right and agree with one another.
 
+## Here There Be Dragons
+
+This specification was spun out of a sheet music organizer website built for a volunteer bagpipe band. The documents and reference files were put together with the help of AI agents (Claude, GitHub Copilot, Codex, and Antigravity/Gemini) both to save time and as a learning experience in agent-assisted development. While the rules were cross-checked against real-world `.bww` files and other implementations, there may still be errors or gaps.
+
+It is released openly in the hope that it will be useful to others and improved by the community—corrections and pull requests are welcome. It is provided as-is with no warranty (see [LICENSE](LICENSE)), so use at your own risk.
+
 ## What's here
 
 | File | Contents |
